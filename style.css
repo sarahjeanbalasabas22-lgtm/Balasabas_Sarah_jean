@@ -1,0 +1,108 @@
+body {
+  margin: 0;
+  
+  font-family: 'Otomanopee One', sans-serif;
+  background-image: url('sarahgg.jpg'); 
+  background-size: cover;            
+  background-repeat: no-repeat;       
+  background-position: center;       
+  background-attachment: fixed; 
+}
+
+
+.grid-container {
+  display: grid;
+  grid-template-columns: repeat(10, 1fr);
+  gap: 10px;
+}
+
+
+.navbar {
+  grid-column: 1 / 11;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 25px;
+  border-radius: 20px;
+  margin: 10px;
+}
+
+
+.nav-left {
+  background-color:#52648A;
+  color: white;
+  font-weight: bold;
+  font-size: 1.5rem;
+  padding: 15px 15px;
+  border-radius: 30px;
+}
+
+
+.nav-right {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  background-color:#52648A;
+  border-radius: 50px;
+}
+
+.nav-right a {
+  text-decoration: none;
+  color: white;
+  padding: 15px 15px;
+  font-size: 1rem;
+  font-weight: bold;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.nav-right a:hover {
+  background-color: #0056b3; 
+  color: #fff;
+  border-radius: 90px; 
+}
+
+#menu {
+  display: none;
+  font-size: 28px;
+  cursor: pointer;
+  color: #007bff;
+}
+
+
+.hero {
+  grid-column: 1 / 11;
+  display: grid;
+  grid-template-columns: repeat(10, 1fr);
+  align-items: center;
+  padding: 50px;
+  min-height: calc(100vh - 100px);
+}
+
+
+.profile {
+  grid-column: 1 / 5;
+  display: flex;
+  justify-content: center;
+}
+
+.profile img {
+  width: 250px;
+  height: 250px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+
+.intro {
+  grid-column: 5 / 11;
+}
+
+.intro h1 {
+  font-size: 2rem;
+  color: #007bff;
+  line-height: 1.5;
+}
+
+.intro span {
+  font-size: 1.3rem;
+}
