@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact</title>
+    <link rel="stylesheet" href="contact.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Otomanopee+One&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div class="grid-container">
+      <header class="navbar">
+        <div class="nav-left">
+          <a href="index.html">PORTFOLIO</a>
+        </div>
+
+        <div class="nav-right" id="navRight">
+          <a href="home.html">HOME</a>
+          <a href="about.html">ABOUT</a>
+          <a href="contact.html">CONTACT</a>
+          <span id="menu">&#9776;</span>
+        </div>
+      </header>
+
+      <main class="hero">
+        <div class="profile">
+          <img src="jean.jpg" alt="Profile Photo" />
+        </div>
+
+        <div class="intro">
+          <h1>Contact Information</h1>
+          <p>
+            Feel free to reach out to me through any of the platforms below:
+          </p>
+
+          <ul>
+            <li>
+              <strong>📧 Gmail:</strong>
+              <a href="mailto:sarahjeanbalasabas22@gmail.com">
+                sarahjeanbalasabas22@gmail.com
+              </a>
+            </li>
+            <li>
+              <strong>📘 Facebook:</strong>
+              <a
+                href="https://www.facebook.com/sarahjean.balasabas"
+                target="_blank"
+              >
+                facebook
+              </a>
+            </li>
+            <li>
+              <strong>📸 Instagram:</strong>
+              <a
+                href="https://www.instagram.com/sarahjeanbalasabas/"
+                target="_blank"
+              >
+                instagram
+              </a>
+            </li>
+            <li>
+              <strong>📞 Contact No.:</strong>
+              <a href="tel:+63 965 9033 005">+63 965 9033 005</a>
+            </li>
+          </ul>
+        </div>
+      </main>
+    </div>
+
+    <script>
+      const menu = document.getElementById("menu");
+      const navRight = document.getElementById("navRight");
+
+      menu.addEventListener("click", () => {
+        navRight.classList.toggle("active");
+      });
+    </script>
+  </body>
+</html>

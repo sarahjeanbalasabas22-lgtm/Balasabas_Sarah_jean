@@ -1,0 +1,260 @@
+body {
+    margin: 0;
+    font-family: "Otomanopee One", sans-serif;
+    background-image: url("sarahgg.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-attachment: fixed;
+    color: #fff;
+  }
+  
+  .grid-container {
+    display: grid;
+    grid-template-columns: repeat(10, 1fr);
+    gap: 10px;
+  }
+  
+  
+  .navbar {
+    grid-column: 1 / 11;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 25px;
+    border-radius: 20px;
+    margin: 10px;
+    background: none;
+  }
+  
+  .nav-left {
+    background: rgba(82, 100, 138, 0.9);
+    padding: 12px 20px;
+    border-radius: 40px;
+    margin-right: 10px;
+  }
+  
+  .nav-left a {
+    text-decoration: none;
+    color: #fff;
+    font-size: 1.5rem;
+    font-weight: bold;
+    letter-spacing: 1px;
+    transition: 0.3s;
+  }
+  
+  .nav-left a:hover {
+    color: #03045e;
+  }
+  
+  .nav-right {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    position: relative;
+    background: rgba(82, 100, 138, 0.9);
+    border-radius: 40px;
+    padding: 10px 25px;
+  }
+  
+  .nav-right a {
+    text-decoration: none;
+    color: white;
+    padding: 10px 15px;
+    font-size: 1rem;
+    font-weight: bold;
+    border-radius: 30px;
+    transition: all 0.3s ease;
+  }
+  
+  .nav-right a:hover {
+    background-color: #00b4d8;
+    color: #fff;
+  }
+  
+  #menu {
+    display: none;
+    font-size: 30px;
+    cursor: pointer;
+    color: white;
+  }
+  
+  
+  .hero {
+    grid-column: 1 / 11;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+    padding: 60px;
+    min-height: calc(100vh - 120px);
+    text-align: left;
+  }
+  
+  
+  .profile img {
+    width: 280px;
+    height: 280px;
+    border-radius: 50%;
+    object-fit: cover;
+  }
+  
+ 
+  .intro h1 {
+    font-size: 2.5rem;
+    color: #00b4d8;
+    line-height: 1.6;
+    max-width: 650px;
+  }
+
+  .intro p{
+      font-size: 1.3rem;
+  }
+  
+
+ @media screen and (max-width: 1000px) {
+    .hero {
+      gap: 30px;
+      padding: 40px;
+    }
+  
+    .intro h1 {
+        font-size: 2rem;
+      }
+  
+      .intro p{
+          font-size: 1.3rem;
+      }
+  
+    .profile img {
+      width: 240px;
+      height: 240px;
+    }
+  }
+  
+  @media screen and (max-width: 800px) {
+    .nav-right a {
+      display: none;
+    }
+  
+    #menu {
+      display: inline-block;
+    }
+  
+    .nav-right.active {
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-end;
+      align-items: center;
+      position: absolute;
+      top: 60px;
+      right: 0;
+      background-color: rgba(82, 100, 138, 0.95);
+      border-radius: 10px;
+      padding: 10px 20px;
+      gap: 0.5rem;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
+    }
+  
+    .nav-right.active a {
+      display: block;
+      width: 100%;
+      text-align: center;
+    }
+  
+    
+    .hero {
+      display: grid;
+      grid-template-columns: repeat(10, 1fr);
+      align-items: center;
+      text-align: left;
+      gap: 20px;
+      padding: 40px 20px;
+    }
+  
+    .profile {
+      grid-column: 1 / 5;
+      display: flex;
+      justify-content: center;
+    }
+  
+    .profile img {
+      width: 200px;
+      height: 200px;
+    }
+  
+    .intro {
+      grid-column: 5 / 11;
+    }
+  
+    .intro h1 {
+      font-size: 2rem;
+      line-height: 1.4;
+    }
+  
+    .intro p {
+      font-size: 1.5rem;
+    }
+  }
+  
+  
+  @media screen and (max-width: 600px) {
+    .navbar {
+      padding: 10px 20px;
+    }
+  
+    .profile {
+        grid-column: 1 / 11;
+        display: flex;
+        justify-content: center;
+      }
+    
+      .profile img {
+        width: 200px;
+        height: 200px;
+      }
+    
+      .intro {
+        grid-column: 1/ 11;
+      }
+    
+      .intro h1 {
+        font-size: 1.5rem;
+        line-height: 1.4;
+      }
+    
+      .intro p {
+        font-size: 1rem;
+      }
+    }
+  
+  @media screen and (max-width: 400px) {
+    .hero {
+      padding: 20px;
+    }
+  
+    .profile {
+        grid-column: 1 / 11;
+        display: flex;
+        justify-content: center;
+      }
+    
+      .profile img {
+        width: 200px;
+        height: 200px;
+      }
+    
+      .intro {
+        grid-column: 1/ 11;
+      }
+    
+      .intro h1 {
+        font-size: 1rem;
+        line-height: 1.4;
+      }
+    
+      .intro p {
+        font-size: .7rem;
+      }
+  }
+  
